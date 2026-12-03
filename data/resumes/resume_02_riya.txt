@@ -1,0 +1,76 @@
+RESUME
+
+Name: Riya Verma
+Email: riya.verma@example.com
+Location: Ahmedabad, Gujarat
+Role: NLP and Generative AI Intern
+
+PROFESSIONAL SUMMARY
+
+Computer Science graduate focused on Natural Language Processing and
+Generative AI. Familiar with text preprocessing, transformer models,
+semantic search, and retrieval-based language model applications.
+Interested in building intelligent document-processing systems.
+
+TECHNICAL SKILLS
+
+Programming:
+Python, SQL
+
+Natural Language Processing:
+NLTK, spaCy, Text Cleaning, Tokenization, TF-IDF,
+Word2Vec, FastText, Named Entity Recognition
+
+Deep Learning:
+PyTorch, Transformers, BERT, LSTM, GRU
+
+Generative AI:
+LangChain, LangGraph, RAG, Prompt Engineering,
+Embeddings, Vector Databases
+
+Retrieval:
+FAISS, Qdrant, BM25, Hybrid Search,
+Reciprocal Rank Fusion
+
+Tools:
+Git, GitHub, Jupyter Notebook
+
+PROJECTS
+
+1. Hybrid Search Knowledge Assistant
+
+Created a document-based question-answering assistant using hybrid retrieval.
+
+Responsibilities:
+- Processed technical documents.
+- Implemented text chunking and embedding generation.
+- Used FAISS for semantic retrieval.
+- Used BM25 for keyword-based retrieval.
+- Combined retrieval rankings using Reciprocal Rank Fusion.
+- Generated answers using retrieved context.
+- Returned source passages for answer verification.
+
+2. Customer Review Sentiment Analysis
+
+Built a sentiment classification model to categorize customer reviews.
+
+Responsibilities:
+- Cleaned and normalized text data.
+- Created TF-IDF features.
+- Trained a Logistic Regression classifier.
+- Evaluated the model using precision, recall, and F1-score.
+- Analyzed incorrectly classified reviews.
+
+EDUCATION
+
+Bachelor of Technology in Computer Science
+Graduation Year: 2025
+
+EXPERIENCE
+
+Academic and personal projects.
+
+CAREER OBJECTIVE
+
+Seeking an NLP or GenAI internship involving text processing,
+transformer models, retrieval systems, and LLM applications.

@@ -1,0 +1,70 @@
+RESUME
+
+Name: Sana Khan
+Email: sana.khan@example.com
+Location: Indore, Madhya Pradesh
+Role: Machine Learning Intern
+
+PROFESSIONAL SUMMARY
+
+Computer Science graduate with practical knowledge of supervised
+machine learning, feature engineering, and model evaluation.
+Interested in developing predictive models for business applications.
+
+TECHNICAL SKILLS
+
+Programming:
+Python, SQL
+
+Machine Learning:
+Scikit-learn, XGBoost, LightGBM, Logistic Regression,
+Random Forest, Decision Trees
+
+Data Processing:
+Pandas, NumPy
+
+Evaluation:
+Accuracy, Precision, Recall, F1-score,
+ROC-AUC, Confusion Matrix
+
+Visualization:
+Matplotlib, Seaborn
+
+PROJECTS
+
+1. Customer Churn Prediction
+
+Developed a classification model to predict customer churn.
+
+Responsibilities:
+- Cleaned customer datasets.
+- Handled missing values and categorical features.
+- Performed feature engineering.
+- Trained Logistic Regression and Random Forest models.
+- Compared models using F1-score and ROC-AUC.
+- Analyzed the confusion matrix.
+
+2. Customer Review Sentiment Classification
+
+Built a text classification baseline for customer reviews.
+
+Responsibilities:
+- Preprocessed text data.
+- Generated TF-IDF features.
+- Trained a Logistic Regression classifier.
+- Evaluated performance on test data.
+- Reviewed misclassified examples.
+
+EDUCATION
+
+Bachelor of Technology in Computer Science
+Graduation Year: 2025
+
+EXPERIENCE
+
+Academic and personal machine learning projects.
+
+CAREER OBJECTIVE
+
+Seeking a Machine Learning internship where I can contribute
+to data preparation, model development, and model evaluation.

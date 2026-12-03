@@ -1,0 +1,57 @@
+JOB DESCRIPTION
+
+Job Title: Data Analyst Intern
+Company: BluePeak Analytics
+Location: Vadodara, Gujarat
+Employment Type: Internship
+
+ABOUT THE COMPANY
+
+BluePeak Analytics is a fictional analytics company that helps
+businesses understand their operational and customer data.
+
+ABOUT THE ROLE
+
+The Data Analyst Intern will support the analytics team by
+cleaning datasets, writing SQL queries, preparing reports,
+and creating dashboards.
+
+RESPONSIBILITIES
+
+- Clean and validate structured datasets.
+- Write SQL queries using joins and aggregations.
+- Use CTEs and subqueries for data analysis.
+- Perform exploratory data analysis.
+- Identify trends and patterns in business data.
+- Build dashboards using Power BI.
+- Prepare recurring reports.
+- Communicate findings to non-technical stakeholders.
+
+REQUIRED SKILLS
+
+- SQL.
+- Excel.
+- Data cleaning.
+- Descriptive statistics.
+- Data visualization.
+- Analytical thinking.
+
+PREFERRED SKILLS
+
+- Python.
+- Pandas and NumPy.
+- Power BI or Tableau.
+- Basic machine learning.
+- Customer segmentation.
+- PostgreSQL or MySQL.
+
+EDUCATION
+
+Final-year student or recent graduate in Statistics,
+Computer Science, Mathematics, or a related field.
+
+WHAT WE OFFER
+
+- Exposure to real-world analytics workflows.
+- Experience working with business datasets.
+- Opportunity to develop reporting and analytical skills.

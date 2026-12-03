@@ -1,0 +1,77 @@
+RESUME
+
+Name: Aarav Sharma
+Email: aarav.sharma@example.com
+Location: Jaipur, Rajasthan
+Role: AI/ML Engineer Intern
+
+PROFESSIONAL SUMMARY
+
+Computer Science graduate with a strong interest in Artificial Intelligence,
+Machine Learning, and Generative AI. Experienced in developing academic and
+personal projects involving machine learning models, document retrieval,
+and question-answering systems. Interested in applying AI techniques to
+real-world business problems.
+
+TECHNICAL SKILLS
+
+Programming:
+Python, SQL
+
+Machine Learning:
+Scikit-learn, XGBoost, Logistic Regression, Random Forest,
+Decision Trees, K-Means Clustering
+
+Data Processing:
+Pandas, NumPy, Matplotlib
+
+Generative AI:
+LangChain, RAG, FAISS, Sentence Transformers,
+Text Embeddings, Prompt Engineering
+
+Backend:
+FastAPI, REST APIs
+
+Tools:
+Git, GitHub, VS Code
+
+PROJECTS
+
+1. Resume and Job Description Q&A System
+
+Developed a retrieval-augmented question-answering system that allows
+users to ask questions about resumes and job descriptions.
+
+Responsibilities:
+- Loaded resume and job description documents.
+- Split documents into smaller text chunks.
+- Generated embeddings for document chunks.
+- Stored embeddings in a FAISS vector database.
+- Retrieved relevant chunks using semantic similarity.
+- Generated answers using a large language model.
+- Included source information to support generated answers.
+
+2. Sensor Fault Detection
+
+Developed a machine learning classification model to identify potential
+sensor faults from structured sensor data.
+
+Responsibilities:
+- Performed data cleaning and preprocessing.
+- Conducted exploratory data analysis.
+- Trained an XGBoost classification model.
+- Evaluated the model using precision, recall, and F1-score.
+
+EDUCATION
+
+Bachelor of Technology in Computer Science
+Graduation Year: 2026
+
+EXPERIENCE
+
+Academic and personal projects.
+
+CAREER OBJECTIVE
+
+Seeking an AI/ML internship where I can contribute to machine learning
+and Generative AI projects while improving my practical engineering skills.

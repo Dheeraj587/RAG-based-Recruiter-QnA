@@ -1,0 +1,69 @@
+RESUME
+
+Name: Meera Patel
+Email: meera.patel@example.com
+Location: Vadodara, Gujarat
+Role: Data Analyst Intern
+
+PROFESSIONAL SUMMARY
+
+Statistics graduate interested in data analytics and business intelligence.
+Experienced in preparing datasets, writing SQL queries, performing
+exploratory data analysis, and creating interactive dashboards.
+Enjoys converting business data into useful insights.
+
+TECHNICAL SKILLS
+
+Programming:
+Python, SQL
+
+Data Analysis:
+Pandas, NumPy, Excel, Data Cleaning,
+Exploratory Data Analysis, Descriptive Statistics
+
+Visualization:
+Power BI, Matplotlib, Seaborn
+
+Database:
+MySQL, PostgreSQL
+
+Machine Learning:
+K-Means Clustering, Logistic Regression
+
+PROJECTS
+
+1. Retail Sales Analysis Dashboard
+
+Created a dashboard to analyze retail sales performance.
+
+Responsibilities:
+- Cleaned and validated sales records.
+- Used SQL joins and aggregation queries.
+- Analyzed monthly revenue and product performance.
+- Created Power BI KPI cards and charts.
+- Identified high-performing product categories.
+
+2. Customer Segmentation
+
+Applied clustering to identify different customer groups.
+
+Responsibilities:
+- Prepared customer purchase data.
+- Applied K-Means clustering.
+- Compared customer spending and purchase frequency.
+- Visualized customer segments.
+- Prepared a summary of business recommendations.
+
+EDUCATION
+
+Bachelor of Science in Statistics
+Graduation Year: 2025
+
+EXPERIENCE
+
+Academic projects and data analytics coursework.
+
+CAREER OBJECTIVE
+
+Seeking a Data Analyst internship where I can use SQL,
+Python, Excel, and Power BI to support data-driven decisions.

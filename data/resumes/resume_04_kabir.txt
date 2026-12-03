@@ -1,0 +1,69 @@
+RESUME
+
+Name: Kabir Singh
+Email: kabir.singh@example.com
+Location: Udaipur, Rajasthan
+Role: Python Backend Developer Intern
+
+PROFESSIONAL SUMMARY
+
+Computer Science graduate focused on Python backend development,
+REST API development, and relational database management.
+Interested in building reliable backend systems and AI application
+infrastructure.
+
+TECHNICAL SKILLS
+
+Programming:
+Python, SQL
+
+Backend:
+FastAPI, Flask, REST APIs, Pydantic
+
+Database:
+PostgreSQL, SQLite, SQLAlchemy
+
+Development:
+Git, GitHub, Docker, API Testing
+
+Cloud:
+AWS Fundamentals
+
+PROJECTS
+
+1. Support Ticket Management API
+
+Developed a REST API for managing customer support tickets.
+
+Responsibilities:
+- Created API endpoints using FastAPI.
+- Used Pydantic for request validation.
+- Designed relational database tables.
+- Used SQLAlchemy ORM for database operations.
+- Implemented ticket creation, retrieval, and updating.
+- Added filtering and pagination.
+
+2. Machine Learning Model API
+
+Created an API to serve predictions from a trained classification model.
+
+Responsibilities:
+- Loaded a trained machine learning model.
+- Created prediction endpoints using Flask.
+- Validated incoming request data.
+- Returned predictions in JSON format.
+- Documented API endpoints.
+
+EDUCATION
+
+Bachelor of Technology in Information Technology
+Graduation Year: 2026
+
+EXPERIENCE
+
+Personal and academic software development projects.
+
+CAREER OBJECTIVE
+
+Seeking a Python backend internship involving API development,
+database design, and backend services for AI applications.

@@ -1,0 +1,57 @@
+JOB DESCRIPTION
+
+Job Title: Machine Learning Intern
+Company: VertexWorks Data
+Location: Indore, Madhya Pradesh
+Employment Type: Internship
+
+ABOUT THE COMPANY
+
+VertexWorks Data is a fictional company building data-driven
+solutions for business forecasting and predictive analytics.
+
+ABOUT THE ROLE
+
+The Machine Learning Intern will assist the ML team in preparing
+datasets, training models, evaluating performance, and supporting
+the deployment of machine learning solutions.
+
+RESPONSIBILITIES
+
+- Perform data cleaning and preprocessing.
+- Conduct exploratory data analysis.
+- Perform feature engineering.
+- Train classification and regression models.
+- Compare models using appropriate evaluation metrics.
+- Tune model parameters.
+- Document experiments and results.
+- Help deploy models through simple APIs.
+
+REQUIRED SKILLS
+
+- Python.
+- Pandas and NumPy.
+- Scikit-learn.
+- Supervised machine learning.
+- Feature engineering.
+- Model evaluation.
+
+PREFERRED SKILLS
+
+- XGBoost.
+- LightGBM.
+- SQL.
+- FastAPI or Flask.
+- Docker.
+- AWS fundamentals.
+
+EDUCATION
+
+Final-year student or recent graduate in Computer Science,
+Statistics, Mathematics, or a related field.
+
+WHAT WE OFFER
+
+- Hands-on machine learning experience.
+- Opportunity to work with data scientists.
+- Exposure to model development and deployment workflows.

@@ -1,0 +1,61 @@
+JOB DESCRIPTION
+
+Job Title: Generative AI / RAG Intern
+Company: Northstar AI Labs
+Location: Ahmedabad, Gujarat
+Employment Type: Internship
+
+ABOUT THE COMPANY
+
+Northstar AI Labs is a fictional technology company developing
+AI-powered applications for enterprise knowledge management.
+
+ABOUT THE ROLE
+
+We are looking for a motivated GenAI Intern to help develop
+retrieval-augmented generation applications. The intern will work
+with document ingestion, embeddings, vector databases, and LLMs
+to build intelligent question-answering systems.
+
+RESPONSIBILITIES
+
+- Develop document ingestion and preprocessing pipelines.
+- Implement fixed-size and structural text chunking.
+- Generate embeddings for documents.
+- Store and retrieve vectors using FAISS or Qdrant.
+- Implement semantic and keyword-based retrieval.
+- Experiment with hybrid search and Reciprocal Rank Fusion.
+- Apply metadata filtering during retrieval.
+- Integrate large language models with RAG pipelines.
+- Evaluate retrieval quality and answer relevance.
+- Write clean and maintainable Python code.
+
+REQUIRED SKILLS
+
+- Python programming.
+- Basic SQL and database concepts.
+- Understanding of NLP fundamentals.
+- Understanding of embeddings and vector search.
+- Basic knowledge of RAG architecture.
+- Git and GitHub.
+
+PREFERRED SKILLS
+
+- LangChain or LlamaIndex.
+- FAISS or Qdrant.
+- BM25 and hybrid retrieval.
+- LangGraph.
+- FastAPI.
+- Prompt engineering.
+- RAG evaluation.
+
+EDUCATION
+
+Final-year student or recent graduate in Computer Science,
+Information Technology, or a related field.
+
+WHAT WE OFFER
+
+- Practical experience building GenAI applications.
+- Mentorship from AI engineers.
+- Opportunity to work on portfolio-quality projects.
